@@ -276,3 +276,7 @@ Licensed under the [Apache 2.0 License](LICENSE.md).
 [🌟 Star on GitHub](https://github.com/Life-Experimentalist/Save-Sync) | [📦 VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=VKrishna04.global-save-state)
 
 </div>
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/save-sync](https://vkrishna04.me/projects/save-sync).
