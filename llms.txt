@@ -1,0 +1,10 @@
+# Save-Sync
+
+> Save-Sync is a VS Code extension that makes save points for code, for experiments and prototypes where full version control is more than the work needs.
+
+A save point captures the text of the files in a workspace folder, and restoring it writes those files back over the working copy. This is an overlay rather than a rollback, so files added after the save point stay. Save points are kept in a JSON file under the folder's .vscode directory.
+
+## Links
+
+- [Live site](https://save-sync.vkrishna04.me/)
+- [GitHub repository](https://github.com/Life-Experimentalist/Save-Sync)
